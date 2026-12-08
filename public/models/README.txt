@@ -1,0 +1,1 @@
+Place your Thiruvalluvar Statue .glb file here named "thiruvalluvar.glb" to auto-load it on startup, or drag-and-drop / click "Load Your .GLB File" directly in the 3D viewport (stored locally in IndexedDB).
